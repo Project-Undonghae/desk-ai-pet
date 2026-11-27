@@ -67,7 +67,7 @@
       "@type": "Organization",
       "name": "Project Undonghae"
     },
-    "description": "DAP v1.7.1은 Claude나 Codex에서 시작한 작업을 한 곳에서 이어가는 데스크톱 AI 플랫폼입니다. 대화·문서·프로젝트 맥락을 로컬 메모리로 기억하고, 도구 실행은 기본적으로 승인을 묻되 이 대화에서 항상 허용할 수 있습니다.",
+    "description": "DAP v1.7.1은 Claude나 Codex에서 시작한 작업을 한 곳에서 이어가는 데스크톱 AI 플랫폼입니다. 대화·문서·프로젝트 맥락을 로컬 메모리로 기억하고, 도구 실행은 기본적으로 승인을 묻되 이 대화에서 항상 허용할 수 있습니다. Workspace에는 DOCX·XLSX·PPTX 보기와 편집기가 내장되어 있고, AI가 그 초안을 고치는 기능은 준비 중입니다.",
     "sameAs": [
       "https://www.oshidesk.com/en/"
     ],
@@ -391,7 +391,7 @@
   <div class="card reveal">
     <div class="card-icon">DOC</div>
     <h3 data-i18n="latest_briefing_title">문서 작업 공간</h3>
-    <p data-i18n="latest_briefing_desc">Markdown, DOCX, HWPX, XLSX, PPTX와 웹 문서를 대화 옆에서 열고 편집하거나 미리 봅니다.</p>
+    <p data-i18n="latest_briefing_desc">Workspace에 내장된 보기·편집기로 Markdown, DOCX, HWPX, XLSX, PPTX, HTML을 대화 옆에서 열고 고칩니다. AI가 그 초안을 고치는 기능은 준비 중입니다.</p>
   </div>
   <div class="card reveal">
     <div class="card-icon">PROJECT</div>
@@ -426,7 +426,7 @@
     <article class="card"><div class="card-icon">CREW</div><h3 data-i18n="preview_switch_title">작업창에서 Workspace와 Crew 전환</h3><p data-i18n="preview_switch_desc">화면 전환·숨김·최소화 중에도 진행 중인 실행과 입력 초안을 유지하는 작업 흐름을 준비하고 있습니다.</p></article>
     <article class="card"><div class="card-icon">AI</div><h3 data-i18n="preview_models_title">친구와 함께할 AI 선택</h3><p data-i18n="preview_models_desc">현재 친구와 연결된 Claude·Codex 구독 모델을 선택하고 기존 CLI 로그인을 사용합니다.</p></article>
     <article class="card"><div class="card-icon">WORK</div><h3 data-i18n="preview_project_title">프로젝트별 작업과 기억</h3><p data-i18n="preview_project_desc">친구의 말투·개인 기억을 이어가며 업무 기록을 프로젝트별로 관리합니다. worktree·파일·코드·Git·터미널·협업 전달을 한 작업 흐름으로 연결합니다.</p></article>
-    <article class="card"><div class="card-icon">DOC</div><h3 data-i18n="preview_learning_title">문서와 브라우저를 대화 옆에</h3><p data-i18n="preview_learning_desc">문서 미리보기·편집기와 인앱 브라우저 탭을 한 작업창에 둡니다.</p></article>
+    <article class="card"><div class="card-icon">DOC</div><h3 data-i18n="preview_learning_title">문서와 브라우저를 대화 옆에</h3><p data-i18n="preview_learning_desc">Workspace에 내장된 보기·편집기로 DOCX, XLSX, PPTX를 대화 옆에서 열고 고칩니다. AI가 그 초안을 고치는 기능은 준비 중이고, 인앱 브라우저는 같은 작업창에 있습니다.</p></article>
   </div>
   <p data-i18n="preview_platforms">다음 공개 빌드는 macOS Apple Silicon부터 준비합니다. Windows 후속 공개 일정은 아직 확정되지 않았습니다.</p>
   <a href="developers.html#development-preview" data-i18n="preview_docs">개발 상태와 플랫폼 지원 문서 보기</a>
@@ -657,7 +657,7 @@ const I18N = {
     preview_project_title: "프로젝트별 작업과 기억",
     preview_project_desc: "친구의 말투·개인 기억을 이어가며 업무 기록을 프로젝트별로 관리합니다. worktree·파일·코드·Git·터미널·협업 전달을 한 작업 흐름으로 연결합니다.",
     preview_learning_title: "문서와 브라우저를 대화 옆에",
-    preview_learning_desc: "문서 미리보기·편집기와 인앱 브라우저 탭을 한 작업창에 둡니다.",
+    preview_learning_desc: "Workspace에 내장된 보기·편집기로 DOCX, XLSX, PPTX를 대화 옆에서 열고 고칩니다. AI가 그 초안을 고치는 기능은 준비 중이고, 인앱 브라우저는 같은 작업창에 있습니다.",
     preview_platforms: "다음 공개 빌드는 macOS Apple Silicon부터 준비합니다. Windows 후속 공개 일정은 아직 확정되지 않았습니다.",
     preview_docs: "개발 상태와 플랫폼 지원 문서 보기",
     meta_title: "DAP v1.7.1 Preview - 여러 AI 작업을 한 곳에서 이어가는 데스크톱",
@@ -750,7 +750,7 @@ const I18N = {
     latest_plan_title: "Workspace와 Crew 전환",
     latest_plan_desc: "대화 중심 Workspace와 프로젝트 중심 Crew를 오가며 진행 중인 작업과 입력을 그대로 이어갑니다.",
     latest_briefing_title: "문서 작업 공간",
-    latest_briefing_desc: "Markdown, DOCX, HWPX, XLSX, PPTX와 웹 문서를 대화 옆에서 열고 편집하거나 미리 봅니다.",
+    latest_briefing_desc: "Workspace에 내장된 보기·편집기로 Markdown, DOCX, HWPX, XLSX, PPTX, HTML을 대화 옆에서 열고 고칩니다. AI가 그 초안을 고치는 기능은 준비 중입니다.",
     latest_tray_title: "프로젝트 터미널과 Git",
     latest_tray_desc: "Crew에서 프로젝트, worktree, 파일, Git과 터미널을 한 흐름으로 연결하고 작업 기록을 프로젝트별로 유지합니다.",
     interface_label: "Actual interface",
@@ -831,7 +831,7 @@ const I18N = {
     preview_project_title: "Project work and memory",
     preview_project_desc: "Keep your friend’s speaking style and personal memory while managing work records by project, with worktrees, files, code, Git, terminals, and collaboration handoffs.",
     preview_learning_title: "Documents and browser beside chat",
-    preview_learning_desc: "Document previews, editors, and an in-app browser tab share one workspace.",
+    preview_learning_desc: "DOCX, XLSX, and PPTX open beside the conversation in the workspace’s built-in viewer and editor. AI editing of those drafts is still coming, and the in-app browser shares the same workspace.",
     preview_platforms: "The next public build is being prepared for macOS Apple Silicon first. Windows timing has not been confirmed.",
     preview_docs: "Read development status and platform support",
     meta_title: "DAP v1.7.1 Preview - Pick up any AI work in one place",
@@ -924,7 +924,7 @@ const I18N = {
     latest_plan_title: "Switch between Workspace and Crew",
     latest_plan_desc: "Move between conversation-focused Workspace and project-focused Crew without losing active work or drafts.",
     latest_briefing_title: "Document Workspace",
-    latest_briefing_desc: "Open, edit, or preview Markdown, DOCX, HWPX, XLSX, PPTX, and web documents beside the conversation.",
+    latest_briefing_desc: "Markdown, DOCX, HWPX, XLSX, PPTX, and HTML open beside the conversation in the workspace’s built-in viewer and editor. AI editing of those drafts is still coming.",
     latest_tray_title: "Project terminals and Git",
     latest_tray_desc: "Crew connects projects, worktrees, files, Git, and terminals while keeping work records per project.",
     interface_label: "Actual interface",
